@@ -6,5 +6,7 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="/home/alumno03/proyectos/jar/diaz.jar"/>
+	<classpathentry kind="lib" path="/home/alumno03/proyectos/jar/prada.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

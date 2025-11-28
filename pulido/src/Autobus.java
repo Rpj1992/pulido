@@ -1,5 +1,7 @@
+import es.proyecto.Vendible;
+import es.tallerGrupoClasePrada.Reparable;
 
-public class Autobus extends Transporte{
+public class Autobus extends Transporte implements Reparable, Vendible{
 
 	private int numPlazas;
 	private boolean tieneConductor;
@@ -31,13 +33,16 @@ public class Autobus extends Transporte{
 		System.out.println("Iniciando viaje de mi autobus"+toString());
 		
 	}
+	
+	@Override
+	public void reparar() {
+		System.out.println("El autobus está siendo reparable en el taller de DIEGO");
+	}
 
 	@Override
 	public String toString() {
 		return "Autobus [Marca="+ marca +", Modelo="+modelo+
 				"numPlazas=" + numPlazas + ", tieneConductor=" + tieneConductor + "]";
 	}
-	
-	
 	
 }
